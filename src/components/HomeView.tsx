@@ -150,7 +150,7 @@ export function HomeView({
 
       {/* 3 Courts Showcase */}
       <section id="daftar-lapangan" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div className="mb-10">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-blue-700">
               Fasilitas Lapangan
@@ -159,9 +159,6 @@ export function HomeView({
               Pilihan Lapangan PandawaGor
             </h2>
           </div>
-          <p className="text-sm text-slate-600 max-w-md">
-            Seluruh lapangan dilengkapi matras berperedam kejut dan garis standar BWF. Tarif dihitung per jam sesuai pilihan lapangan.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
